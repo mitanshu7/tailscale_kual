@@ -86,6 +86,13 @@ Default: `--ssh` Example: `--ssh --accept-routes`
 
 NOTE: If you re-send a file, Taildrop refuses to overwrite it. This results in a non-zero exit code. Please always check your library (or the cofigured folder) before checking the logs at `/mnt/us/extensions/tailscale/bin/taildrop_receive_files_log.txt`.
 
+## Status
+
+1. Check the status of Tailscale client by clicking on `Check Tailscale status`. 
+2. You should either see `Running` or `Stopped`.
+3. In case you see `Stopped`, you can click on `Start Tailscale` to start the process. Check the status again.
+
+Note: This only checks via the `tailscale` binary. There is no output if `tailscaled` is stopped.
 
 ## Installing and Updating Tailscale Binaries
 

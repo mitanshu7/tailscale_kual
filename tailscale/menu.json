@@ -81,8 +81,18 @@
 					"internal": "status Receive_Taildrop_Files"
 				},
 				{
-					"name": "Install / Update Binaries",
+					"name": "Check Tailscale status",
 					"priority": 6,
+					"action": "/mnt/us/extensions/tailscale/bin/tailscale_status.sh",
+					"exitmenu": false,
+					"checked": true,
+					"refresh": false,
+					"status": true,
+					"internal": "status Check_Tailscale_Status"
+				},
+				{
+					"name": "Install / Update Binaries",
+					"priority": 7,
 					"action": "/mnt/us/extensions/tailscale/bin/update_tailscale.sh",
 					"exitmenu": false,
 					"checked": true,

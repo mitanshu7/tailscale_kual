@@ -2,7 +2,7 @@
 <extension>
 	<information>
 		<name>Tailscale</name>
-		<version>0.4</version>
+		<version>0.5</version>
 		<author>Mitanshu Sukhwani</author>
 		<id>tailscale</id>
 	</information>
