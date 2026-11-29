@@ -21,7 +21,7 @@ eips_log() {
 echo "[$(date)] Starting Taildrop receive..." > "$LOG"
 eips_log "Receiving files from Taildrop..."
 
-if "$TAILSCALE" file get $TAILDROP_ARGS >> "$LOG" 2>&1; then
+if "$TAILSCALE" file get "$TAILDROP_ARGS" >> "$LOG" 2>&1; then
     eips_log "Files received!"
 else
     eips_log "Files may already exist. First check folder, then logs."
