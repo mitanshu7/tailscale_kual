@@ -78,6 +78,15 @@ Runs `tailscaled` without the userspace-networking flag, relying on the kernel's
 
 Default: `--ssh` Example: `--ssh --accept-routes`
 
+## [Taildrop](https://tailscale.com/docs/features/taildrop?tab=linux)
+
+0. Configure the directory in which to receive files from Taildrop in `tailscale/bin/taildrop.args`. Defaults to `/mnt/us/documents`.
+1. Send files from source machine to your Kindle.
+2. Click on `Receive Taildrop Files` to get the files. 
+
+NOTE: If you re-send a file, Taildrop refuses to overwrite it. This results in a non-zero exit code. Please always check your library (or the cofigured folder) before checking the logs at `/mnt/us/extensions/tailscale/bin/taildrop_receive_files_log.txt`.
+
+
 ## Installing and Updating Tailscale Binaries
 
 The KUAL menu has a single **Install / Update Binaries** entry that handles both cases automatically:

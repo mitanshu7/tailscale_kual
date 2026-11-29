@@ -2,8 +2,8 @@
 <extension>
 	<information>
 		<name>Tailscale</name>
-		<version>0.3</version>
-		<author>Mitanshu</author>
+		<version>0.4</version>
+		<author>Mitanshu Sukhwani</author>
 		<id>tailscale</id>
 	</information>
 	<menus>
