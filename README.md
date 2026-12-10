@@ -74,7 +74,7 @@ Runs `tailscaled` without the userspace-networking flag, relying on the kernel's
 
 ## `tailscale up` arguments (`up.args`)
 
-`start_tailscale.sh` passes the contents of the file `up.args` (in `extensions/tailscale/bin/`) to `tailscale up`, verbatim.  It should be a single line.
+`start_tailscale.sh` passes the contents of the file `up.args` (in `extensions/tailscale/bin/`) to `tailscale up`, verbatim. It should be a single line.
 
 Default: `--ssh` Example: `--ssh --accept-routes`
 
@@ -82,17 +82,17 @@ Default: `--ssh` Example: `--ssh --accept-routes`
 
 0. Configure the directory in which to receive files from Taildrop in `tailscale/bin/taildrop.args`. Defaults to `/mnt/us/documents`.
 1. Send files from source machine to your Kindle.
-2. Click on `Receive Taildrop Files` to get the files. 
+2. Click on `Receive Taildrop Files` to get the files.
 
-NOTE: If you re-send a file, Taildrop refuses to overwrite it. This results in a non-zero exit code. Please always check your library (or the cofigured folder) before checking the logs at `/mnt/us/extensions/tailscale/bin/taildrop_receive_files_log.txt`.
+NOTE: Please check logs at `/mnt/us/extensions/tailscale/bin/taildrop_receive_files_log.txt`.
 
 ## Status
 
-1. Check the status of Tailscale client by clicking on `Check Tailscale status`. 
+1. Check the status of Tailscale client by clicking on `Check Tailscale status`.
 2. You should either see `Running` or `Stopped`.
 3. In case you see `Stopped`, you can click on `Start Tailscale` to start the process. Check the status again.
 
-Note: This only checks via the `tailscale` binary. There is no output if `tailscaled` is stopped.
+Note: This only checks via the `tailscale` binary. There is no output if `tailscaled` daemon is not running.
 
 ## Installing and Updating Tailscale Binaries
 

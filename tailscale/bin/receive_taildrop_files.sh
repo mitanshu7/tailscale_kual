@@ -9,7 +9,7 @@ TAILDROP_ARGS_FILE=/mnt/us/extensions/tailscale/bin/taildrop.args
 if [ -f "$TAILDROP_ARGS_FILE" ]; then
     TAILDROP_ARGS=$(cat "$TAILDROP_ARGS_FILE")
 else
-    TAILDROP_ARGS=/mnt/us/documents
+    TAILDROP_ARGS="--conflict=rename /mnt/us/documents"
 fi
 
 eips_log() {
@@ -24,6 +24,6 @@ eips_log "Receiving files from Taildrop..."
 if "$TAILSCALE" file get "$TAILDROP_ARGS" >> "$LOG" 2>&1; then
     eips_log "Files received!"
 else
-    eips_log "Files may already exist. First check folder, then logs."
+    eips_log "Failed to receive. Please check logs."
     exit 1
 fi
